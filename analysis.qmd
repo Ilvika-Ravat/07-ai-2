@@ -1,0 +1,20 @@
+---
+title: "Exploring Storms"
+author: "Ilvika"
+execute:
+  echo: false
+format: html
+---
+
+```{r setup, include=FALSE}
+suppressPackageStartupMessages(library(tidyverse))
+```
+
+```{r plot-storms, fig.width=8, fig.height=4}
+storms %>%
+  count(year) %>%
+  ggplot(aes(x = year, y = n)) +
+  geom_col(fill = "steelblue") +
+  labs(title = "Number of Named Storms per Year", x = "Year", y = "Number of Storms") +
+  theme_minimal()
+```

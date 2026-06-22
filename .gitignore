@@ -1,0 +1,13 @@
+# Quarto project: ignore cache and build directories
+# Keep HTML files (do NOT ignore *.html)
+
+# Quarto cache and build directories
+_cache/
+_site/
+_book/
+_files/
+.quarto/
+
+# Optional: ignore Quarto intermediate files
+*.utf8.md
+*.knit.md
